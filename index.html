@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Restaurante</title>
+  <style>
+    body {
+      background-color: #d9f5d3; /* verde claro */
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      text-align: center;
+      padding: 20px 20px 5px 20px;
+      color: #2e2e2e;
+      font-family: "Georgia", cursive;
+      font-style: italic;
+    }
+
+    .slogan {
+      text-align: center;
+      font-style: italic;
+      font-family: "Georgia", cursive;
+      font-size: 1.2em;
+      color: #444;
+      margin-bottom: 20px;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      margin: 15px;
+      width: 280px;
+      text-align: center;
+      transition: transform 0.3s ease;
+      overflow: hidden;
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      transition: transform 0.4s ease;
+    }
+
+    .card:hover img {
+      transform: scale(1.1);
+    }
+
+    .card h3 {
+      font-family: "Georgia", "Times New Roman", serif;
+      font-weight: bold;
+      font-size: 1.3em;
+      margin: 10px 0 5px 0;
+      color: #2e2e2e;
+    }
+
+    .card p {
+      font-size: 1em;
+      padding: 0 10px 15px 10px;
+      color: #555;
+    }
+
+    /* ==== Enlaces nuevos ==== */
+    .links {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .links a {
+      display: inline-block;
+      margin: 10px 15px;
+      padding: 12px 20px;
+      text-decoration: none;
+      color: white;
+      background-color: #4CAF50;
+      border-radius: 8px;
+      font-weight: bold;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 1s forwards;
+    }
+
+    .links a:nth-child(1) {
+      animation-delay: 0.2s;
+    }
+    .links a:nth-child(2) {
+      animation-delay: 0.4s;
+    }
+    .links a:nth-child(3) {
+      animation-delay: 0.6s;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Garden Jade</h1>
+  <div class="slogan">“Tu bienestar con sabor oriental”</div>
+
+  <div class="container">
+    <div class="card">
+      <img src="imagen1.jpeg" alt="Platillo 1">
+      <h3>Ensalada Energizante de Quinoa y Edamame con Aderezo de Jengibre y Limón</h3>
+      <p>Una ensalada vibrante y nutritiva que combina la proteína de la quinoa y el edamame con vegetales frescos y un aderezo cítrico y picante.</p>
+    </div>
+
+    <div class="card">
+      <img src="imagen2.jpeg" alt="Platillo 2">
+      <h3>Rollitos vietnamitas frescos con salsa de cacahuate</h3>
+      <p>Estos rollitos son ligeros, refrescantes y llenos de sabor, perfectos para un almuerzo o una cena ligera.</p>
+    </div>
+
+    <div class="card">
+      <img src="imagen3.jpeg" alt="Platillo 3">
+      <h3>Curry de verduras con leche de coco y arroz integral</h3>
+      <p>Un plato reconfortante y nutritivo, lleno de verduras frescas, sabores picantes y cremosidad de la leche de coco.</p>
+    </div>
+  </div>
+
+  <!-- Sección de enlaces nuevos -->
+  <div class="links">
+    <a href="menu.html">Ver Menú</a>
+    <a href="conocenos.pdf" download>Conócenos (PDF)</a>
+    <a href="calificacion.html">Califica Nuestra Página</a>
+  </div>
+
+</body>
+</html>

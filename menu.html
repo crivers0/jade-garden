@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú - Restaurante Verde</title>
+  <style>
+    body {
+      background-color: #ccffcc;
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    h1 {
+      color: #2e7d32;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .platillo {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .platillo:hover {
+      transform: translateY(-5px);
+    }
+
+    .platillo img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      transition: transform 0.4s ease;
+    }
+
+    .platillo img:hover {
+      transform: scale(1.1);
+    }
+
+    .platillo h3 {
+      color: #2e7d32;
+      margin: 10px 0 5px;
+    }
+
+    .platillo p {
+      margin: 5px 0;
+      color: #555;
+    }
+
+    .platillo span {
+      font-weight: bold;
+      color: #1b5e20;
+    }
+
+    .boton-inicio {
+      display: block;
+      width: fit-content;
+      margin: 40px auto;
+      padding: 12px 25px;
+      background-color: #2e7d32;
+      color: white;
+      font-weight: bold;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background-color 0.3s, transform 0.3s;
+    }
+
+    .boton-inicio:hover {
+      background-color: #1b5e20;
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+  <h1>Menú Garden Jade</h1>
+
+  <div class="menu">
+    <!-- 10 comidas -->
+    <div class="platillo">
+      <img src="uno.jpeg" alt="platillo1">
+      <h3>Ensalada Energizante de Quinoa y Edamame con Aderezo de Jengibre y Limón</h3>
+      <p>Una ensalada vibrante y nutritiva que combina la proteína de la quinoa y el edamame con vegetales frescos y un aderezo cítrico y picante.</p>
+      <span>$150</span>
+    </div>
+
+    <div class="platillo">
+      <img src="diez.jpeg" alt="Enchiladas Verdes">
+      <h3>Salmón Teriyaki con Espárragos y Arroz de Coliflor</h3>
+      <p>Un plato elegante y saludable que combina el sabor rico del salmón con la dulzura del teriyaki, acompañado de espárragos frescos y un ligero arroz de coliflor.</p>
+      <span>$250</span>
+    </div>
+
+    <div class="platillo">
+      <img src="dos.jpeg" alt="Sopa Azteca">
+      <h3>Rollitos vietnamitas frescos con salsa de cacahuate</h3>
+      <p>Estos rollitos son ligeros, refrescantes y llenos de sabor, perfectos para un almuerzo o una cena ligera.</p>
+      <span>$100</span>
+    </div>
+
+    <div class="platillo">
+      <img src="tres.jpeg" alt="Quesadillas">
+      <h3>Curry de verduras con leche de coco y arroz integra</h3>
+      <p>Un plato reconfortante y nutritivo, lleno de verduras frescas, sabores picantes y cremosidad de la leche de coco.</p>
+      <span>$155</span>
+    </div>
+
+    <div class="platillo">
+      <img src="cuatro.jpeg" alt="Pollo con Mole">
+      <h3>Sopa Miso con Tofu y Algas Wakame</h3>
+      <p>Una sopa reconfortante y nutritiva, ideal para un almuerzo ligero o como entrante antes de una comida. El miso le da un sabor umami profundo, mientras que el tofu y las algas wakame aportan proteínas y minerales esenciales.</p>
+      <span>$95</span>
+    </div>
+
+    <div class="platillo">
+      <img src="cinco.jpeg" alt="Chiles Rellenos">
+      <h3>Pad Thai Vegetariano con Cacahuates y Brotes de Soya</h3>
+      <p>Una versión deliciosa y fácil de preparar del clásico plato tailandés, Pad Thai, sin ingredientes de origen animal. Lleno de fideos de arroz, verduras crujientes y una rica salsa agridulce, este Pad Thai vegetariano es una explosión de sabores y texturas.</p>
+      <span>$110</span>
+    </div>
+
+    <div class="platillo">
+      <img src="seis.jpeg" alt="Pozole Rojo">
+      <h3>Ensalada de Quinoa con Aguacate, Frijoles Negros y Aderezo de Cilantro y Limón</h3>
+      <p>Una ensalada nutritiva y refrescante, repleta de proteínas, fibra y grasas saludables. Perfecta para un almuerzo ligero, una cena o como acompañamiento para cualquier comida.</p>
+      <span>$100</span>
+    </div>
+
+    <div class="platillo">
+      <img src="siete.jpeg" alt="Huaraches">
+      <h3>Tacos de Coliflor al Pastor Veganos con Piña Asada</h3>
+      <p>Una versión vegana y saludable de un clásico mexicano, los tacos al pastor. La coliflor marinada en una sabrosa salsa al pastor se asa a la perfección y se sirve en tortillas de maíz con piña asada dulce y picante.</p>
+      <span>$35/pza</span>
+    </div>
+
+    <div class="platillo">
+      <img src="ocho.jpeg" alt="Fajitas de Res">
+      <h3>Sopa de Lentejas Rojas y Coco con Curry y Espinacas</h3>
+      <p>Una sopa reconfortante, cremosa y llena de sabor, perfecta para una cena nutritiva y fácil de preparar. Las lentejas rojas se cocinan en leche de coco con curry aromático, espinacas frescas y un toque de limón.</p>
+      <span>$105</span>
+    </div>
+
+    <div class="platillo">
+      <img src="nueve.jpeg" alt="Carne Asada">
+      <h3>Curry de Garbanzos con Espinacas y Tomate (Chana Masala)</h3>
+      <p>Un plato clásico de la cocina india, el Chana Masala, o curry de garbanzos, es una receta vegetariana sabrosa y reconfortante, llena de especias y aromas. Esta versión incluye espinacas y tomate para una mayor nutrición y sabor.</p>
+      <span>$120</span>
+    </div>
+
+    <!-- 5 bebidas -->
+    <div class="platillo">
+      <img src="b1.jpeg" alt="Agua de Horchata">
+      <h3>Té Helado de Lychee y Rosas con Tapioca de Coco</h3>
+      <p>Esta bebida combina la dulzura exótica del lychee con el aroma floral de las rosas, creando una experiencia gustativa única y refrescante. La tapioca de coco añade una textura masticable y un toque tropical, elevando esta bebida a un nivel superior de innovación y placer sensorial.</p>
+      <span>$55</span>
+    </div>
+
+    <div class="platillo">
+      <img src="b2.jpeg" alt="Agua de Jamaica">
+      <h3>Sake de Pepino y Menta con Shiso y Sal de Yuzu</h3>
+      <p>Una bebida refrescante y sofisticada que fusiona lo tradicional con lo moderno. El sake, base de la bebida, se combina con el frescor del pepino y la menta, realzado por las notas herbáceas del shiso y el toque cítrico y salado de la sal de yuzu. Esta bebida es un viaje sensorial que transporta a los sofisticados bares de Tokio.</p>
+      <span>$60</span>
+    </div>
+
+    <div class="platillo">
+      <img src="b3.jpeg" alt="Limonada">
+      <h3>ake de Pepino y Menta con Shiso y Sal de Yuzu</h3>
+      <p>Una bebida refrescante y sofisticada que fusiona lo tradicional con lo moderno. El sake, base de la bebida, se combina con el frescor del pepino y la menta, realzado por las notas herbáceas del shiso y el toque cítrico y salado de la sal de yuzu. Esta bebida es un viaje sensorial que transporta a los sofisticados bares de Tokio.</p>
+      <span>$60</span>
+    </div>
+
+    <div class="platillo">
+      <img src="b4.jpeg" alt="Cerveza Artesanal">
+      <h3>Infusión Fría de Té de Jazmín con Perlas de Sago de Mango y Jengibre Confitado</h3>
+      <p>Esta bebida combina la delicadeza floral del té de jazmín con la dulzura tropical del mango, el suave sabor del sago y el toque especiado del jengibre confitado. Una infusión fría que equilibra sabores y texturas, creando una experiencia refrescante y sofisticada, perfecta para los paladares más exigentes.</p>
+      <span>$65</span>
+    </div>
+
+    <div class="platillo">
+      <img src="b5.jpeg" alt="Café de Olla">
+      <h3>Cóctel de Soju con Sandía, Albahaca Tailandesa y un Toque de Chile</h3>
+      <p>Un cóctel vibrante y audaz que combina la suavidad del soju coreano con la frescura de la sandía, el aroma anisado de la albahaca tailandesa y un sutil toque picante de chile. Esta bebida ofrece una explosión de sabores inesperados, creando una experiencia refrescante y estimulante, ideal para quienes buscan algo fuera de lo común.</p>
+      <span>$150</span>
+    </div>
+  </div>
+
+  <a href="index.html" class="boton-inicio">Volver al inicio</a>
+</body>
+</html>

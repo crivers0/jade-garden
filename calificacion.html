@@ -1,0 +1,181 @@
+<!-- Formulario de Calificación - Garden Jade -->
+<form
+  action="https://formspree.io/f/meolwdal"
+  method="POST"
+  class="gj-form"
+>
+  <h2>🌿 Califica tu experiencia en Garden Jade 🌿</h2>
+  <p>Tu opinión nos ayuda a seguir creciendo y ofreciendo lo mejor.</p>
+
+  <!-- Nombre -->
+  <label class="gj-label">
+    Nombre completo:
+    <input type="text" name="name" placeholder="Escribe tu nombre">
+  </label>
+
+  <!-- Email -->
+  <label class="gj-label">
+    Tu email:
+    <input type="email" name="email" required placeholder="tu@ejemplo.com">
+  </label>
+
+  <!-- Comentario -->
+  <label class="gj-label">
+    Déjanos tu comentario:
+    <textarea name="message" rows="5" placeholder="Escribe aquí tu opinión..."></textarea>
+  </label>
+
+  <!-- Calificación con estrellas -->
+  <fieldset class="gj-rating">
+    <legend>¿Cómo calificas tu experiencia?</legend>
+    <div class="stars">
+      <input type="radio" id="star5" name="rating" value="5">
+      <label for="star5" title="5 estrellas">★</label>
+
+      <input type="radio" id="star4" name="rating" value="4">
+      <label for="star4" title="4 estrellas">★</label>
+
+      <input type="radio" id="star3" name="rating" value="3">
+      <label for="star3" title="3 estrellas">★</label>
+
+      <input type="radio" id="star2" name="rating" value="2">
+      <label for="star2" title="2 estrellas">★</label>
+
+      <input type="radio" id="star1" name="rating" value="1">
+      <label for="star1" title="1 estrella">★</label>
+    </div>
+  </fieldset>
+
+  <!-- Botón enviar -->
+  <button type="submit" class="btn-submit">Enviar calificación</button>
+
+  <!-- Botón volver al inicio -->
+  <div class="btn-center">
+    <button type="button" class="btn-back" onclick="location.href='index.html'">
+      Volver al Inicio
+    </button>
+  </div>
+</form>
+
+<!-- Estilos -->
+<style>
+  body {
+    background: #f5fff8; /* verde muy claro */
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+
+  .gj-form {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    border: 2px solid #c9e9d6;
+    text-align: center;
+  }
+
+  .gj-form h2 {
+    margin-bottom: 10px;
+    color: #0f5a3b;
+  }
+
+  .gj-form p {
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #555;
+  }
+
+  .gj-label {
+    display: block;
+    margin-bottom: 15px;
+    text-align: left;
+    font-weight: 600;
+    color: #234;
+  }
+
+  .gj-label input,
+  .gj-label textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 10px;
+    border: 1px solid #cfe9d9;
+    font-size: 14px;
+    box-sizing: border-box;
+  }
+
+  .gj-rating legend {
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #0f5a3b;
+  }
+
+  .stars {
+    display: inline-flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    gap: 8px;
+    font-size: 36px;
+    user-select: none;
+    margin-bottom: 20px;
+  }
+
+  .stars input {
+    display: none;
+  }
+
+  .stars label {
+    cursor: pointer;
+    color: #ccc;
+    transition: transform 0.2s ease, color 0.2s ease;
+  }
+
+  .stars input:checked ~ label,
+  .stars label:hover,
+  .stars label:hover ~ label {
+    color: #0f8a57;
+    transform: scale(1.2);
+  }
+
+  .btn-submit {
+    display: inline-block;
+    padding: 12px 24px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 12px;
+    background: #0f8a57;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+
+  .btn-submit:hover {
+    background: #0d6c44;
+  }
+
+  .btn-center {
+    text-align: center;
+  }
+
+  .btn-back {
+    padding: 12px 24px;
+    border-radius: 12px;
+    border: 2px solid #0f8a57;
+    background: transparent;
+    color: #0f8a57;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+
+  .btn-back:hover {
+    background: #0f8a57;
+    color: white;
+  }
+</style>
